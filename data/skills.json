@@ -1,0 +1,94 @@
+{
+  "groups": [
+    {
+      "name": "Languages & AI/ML",
+      "items": [
+        "Python",
+        "PowerShell",
+        "Bash",
+        "FastAPI",
+        "pydantic",
+        "NumPy",
+        "DuckDB",
+        "Conformal prediction",
+        "LLM evaluation",
+        "RAG"
+      ]
+    },
+    {
+      "name": "Systems Administration",
+      "items": [
+        "Windows Server",
+        "Linux Administration",
+        "Ubuntu Linux",
+        "CentOS Linux",
+        "Server Provisioning",
+        "Patch Management"
+      ]
+    },
+    {
+      "name": "Identity & Access",
+      "items": [
+        "Active Directory",
+        "Group Policy Objects",
+        "User Provisioning",
+        "Security Groups",
+        "Access Permissions"
+      ]
+    },
+    {
+      "name": "Virtualization & Cloud",
+      "items": [
+        "VMware vSphere",
+        "Hyper-V",
+        "Virtual Machine Administration",
+        "Azure",
+        "AWS",
+        "Cloud Infrastructure Monitoring"
+      ]
+    },
+    {
+      "name": "Networking",
+      "items": [
+        "TCP/IP",
+        "DNS",
+        "DHCP",
+        "VLAN",
+        "VPN",
+        "Firewall Support",
+        "Network Troubleshooting"
+      ]
+    },
+    {
+      "name": "Monitoring & Operations",
+      "items": [
+        "Azure Monitor",
+        "SolarWinds",
+        "Log Analysis",
+        "Root Cause Analysis",
+        "Performance Monitoring"
+      ]
+    },
+    {
+      "name": "IT Service Management",
+      "items": [
+        "ITIL",
+        "Incident Management",
+        "Problem Management",
+        "Change Management",
+        "ServiceNow"
+      ]
+    },
+    {
+      "name": "Automation & Security",
+      "items": [
+        "SCCM/MECM",
+        "Microsoft Intune",
+        "Configuration Management",
+        "Vulnerability Management",
+        "Endpoint Security",
+        "Backup and Recovery"
+      ]
+    }
+  ]
+}

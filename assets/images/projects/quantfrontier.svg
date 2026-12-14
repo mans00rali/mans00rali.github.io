@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-08 quantfrontier schematic</title>
+<desc>Blueprint schematic: generator feeds an integer quantiser, which feeds a simulated backend and a tiny MLP. Both emit Measurement records, which go to frontier.py and then to the demo text report.</desc>
+<defs>
+<style>
+.t{font-family:"IBM Plex Mono, SFMono-Regular, Consolas, monospace";letter-spacing:.06em;fill:#0A2E16;text-transform:uppercase}
+.h{font-size:10px}
+.s{font-size:9px;fill-opacity:.7}
+.n{font-size:12px;fill:#16A34A}
+.box{fill:#FFFFFF;stroke:#0A2E16;stroke-opacity:.6;stroke-width:1}
+.w{stroke:#0A2E16;stroke-opacity:.5;stroke-width:1;fill:none}
+.acc{stroke:#16A34A;stroke-width:1;fill:none}
+</style>
+<pattern id="minor" width="16" height="16" patternUnits="userSpaceOnUse">
+<path d="M16 0 L0 0 0 16" fill="none" stroke="#0A2E16" stroke-opacity="0.05" stroke-width="1"/>
+</pattern>
+<pattern id="major" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0 L0 0 0 80" fill="none" stroke="#0A2E16" stroke-opacity="0.09" stroke-width="1"/>
+</pattern>
+<marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M0,0 L8,4 L0,8 z" fill="#0A2E16" fill-opacity="0.6"/>
+</marker>
+<marker id="aa" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M0,0 L8,4 L0,8 z" fill="#16A34A"/>
+</marker>
+</defs>
+
+<rect width="640" height="360" fill="#F6FBF5"/>
+<rect width="640" height="360" fill="url(#minor)"/>
+<rect width="640" height="360" fill="url(#major)"/>
+
+<rect x="16" y="16" width="608" height="26" class="w"/>
+<text x="28" y="33" class="t h">PN-08 · QUANTFRONTIER · QUANTISATION QUALITY / LATENCY FRONTIER</text>
+
+<!-- main path: generator -> quantiser -->
+<line x1="136" y1="138" x2="168" y2="138" class="acc" marker-end="url(#aa)"/>
+
+<!-- quantiser -> branches -->
+<polyline points="288,138 304,138 304,90 320,90" class="w" marker-end="url(#ah)"/>
+<polyline points="288,138 304,138 304,194 320,194" class="w" marker-end="url(#ah)"/>
+
+<!-- branches -> measurement -->
+<polyline points="440,90 456,90 456,138 470,138" class="w"/>
+<polyline points="440,194 456,194 456,138" class="w"/>
+
+<!-- measurement -> frontier (accent) -->
+<line x1="522" y1="166" x2="522" y2="252" class="acc" marker-end="url(#aa)"/>
+
+<!-- frontier -> demo (accent) -->
+<line x1="470" y1="278" x2="440" y2="278" class="acc" marker-end="url(#aa)"/>
+
+<!-- boxes -->
+<rect x="16" y="110" width="120" height="56" class="box"/>
+<text x="26" y="130" class="t h">Generator</text>
+<text x="26" y="148" class="t s">weights · tasks</text>
+
+<rect x="168" y="110" width="120" height="56" class="box"/>
+<text x="178" y="130" class="t h">Quantise</text>
+<text x="178" y="148" class="t s">int round-trip</text>
+
+<rect x="320" y="64" width="120" height="52" class="box"/>
+<text x="330" y="84" class="t h">Backend</text>
+<text x="330" y="100" class="t s">simulated tasks</text>
+
+<rect x="320" y="168" width="120" height="52" class="box"/>
+<text x="330" y="188" class="t h">Tiny MLP</text>
+<text x="330" y="204" class="t s">real forward</text>
+
+<rect x="470" y="110" width="104" height="56" class="box"/>
+<text x="480" y="130" class="t h">Measurement</text>
+<text x="480" y="148" class="t s">records</text>
+
+<rect x="470" y="252" width="104" height="52" class="box" style="stroke:#16A34A;stroke-opacity:1"/>
+<text x="480" y="274" class="t h">frontier.py</text>
+<text x="480" y="290" class="t s">Pareto+cliffs</text>
+
+<rect x="320" y="252" width="120" height="52" class="box"/>
+<text x="330" y="274" class="t h">demo.py</text>
+<text x="330" y="290" class="t s">text report</text>
+
+<!-- readouts: numbers from brief -->
+<rect x="16" y="252" width="86" height="44" class="w"/>
+<text x="24" y="272" class="t n">16-48-10</text>
+<text x="24" y="288" class="t s">MLP widths</text>
+
+<rect x="110" y="252" width="86" height="44" class="w"/>
+<text x="118" y="272" class="t n">1,600</text>
+<text x="118" y="288" class="t s">eval items</text>
+
+<rect x="204" y="252" width="84" height="44" class="w"/>
+<text x="212" y="272" class="t n">29</text>
+<text x="212" y="288" class="t s">tests</text>
+
+<text x="16" y="332" class="t s">schematic · no LLM · no GPU · pure python stdlib</text>
+</svg>

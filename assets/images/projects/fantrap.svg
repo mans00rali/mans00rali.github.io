@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-05 · FANTRAP · TEXT-TO-SQL GUARD</title>
+<desc>Schematic: question and role go to a model that writes SQL, sqlglot parses it, a guard checks the query with up to 2 repairs or a refusal, clean queries get a LIMIT and run on read-only DuckDB, and an evaluator compares result multisets with a gold query.</desc>
+<defs>
+<pattern id="minor" width="16" height="16" patternUnits="userSpaceOnUse">
+<path d="M16 0 L0 0 0 16" fill="none" stroke="#0A2E16" stroke-opacity="0.05" stroke-width="1"/>
+</pattern>
+<pattern id="major" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0 L0 0 0 80" fill="none" stroke="#0A2E16" stroke-opacity="0.09" stroke-width="1"/>
+</pattern>
+<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0 0 L10 5 L0 10 z" fill="#0A2E16" fill-opacity="0.7"/>
+</marker>
+<marker id="arwg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0 0 L10 5 L0 10 z" fill="#16A34A"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="640" height="360" fill="#F6FBF5"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#minor)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#major)"/>
+
+<rect x="16" y="16" width="608" height="20" fill="#0A2E16" fill-opacity="0.08" stroke="#0A2E16" stroke-opacity="0.5" stroke-width="1"/>
+<text x="24" y="30" font-family="IBM Plex Mono, SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="0.06em" fill="#0A2E16">PN-05 · FANTRAP · TEXT-TO-SQL WITH FAN/CHASM-TRAP GUARD</text>
+
+<g stroke="#16A34A" stroke-width="1.5" fill="none">
+<path d="M126 128 L160 128" marker-end="url(#arwg)"/>
+<path d="M270 128 L304 128" marker-end="url(#arwg)"/>
+<path d="M404 128 L438 128" marker-end="url(#arwg)"/>
+<path d="M503 156 L503 220" marker-end="url(#arwg)"/>
+<path d="M438 246 L404 246" marker-end="url(#arwg)"/>
+<path d="M304 246 L270 246" marker-end="url(#arwg)"/>
+</g>
+<g stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1" fill="none">
+<path d="M503 100 L503 66 L215 66 L215 100" stroke-dasharray="4 3" marker-end="url(#arw)"/>
+<path d="M568 128 L588 128 L588 312 L568 312" stroke-dasharray="4 3" marker-end="url(#arw)"/>
+<path d="M126 246 L160 246" marker-end="url(#arw)"/>
+</g>
+
+<g font-family="IBM Plex Mono, SFMono-Regular, Consolas, monospace" letter-spacing="0.06em" text-anchor="middle">
+<text x="300" y="60" font-size="9" fill="#0A2E16" fill-opacity="0.7">REPAIR · MAX 2 ROUNDS</text>
+<text x="510" y="190" font-size="9" fill="#16A34A" text-anchor="start">CLEAN</text>
+</g>
+
+<g stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1" fill="#FFFFFF" fill-opacity="0.9">
+<rect x="16" y="100" width="110" height="56"/>
+<rect x="160" y="100" width="110" height="56"/>
+<rect x="304" y="100" width="100" height="56"/>
+<rect x="438" y="100" width="130" height="56" stroke="#16A34A" stroke-opacity="0.9"/>
+<rect x="16" y="220" width="110" height="52"/>
+<rect x="160" y="220" width="110" height="52"/>
+<rect x="304" y="220" width="100" height="52"/>
+<rect x="438" y="220" width="130" height="52" stroke="#16A34A" stroke-opacity="0.9"/>
+<rect x="438" y="290" width="130" height="44" stroke-dasharray="4 3"/>
+</g>
+
+<g font-family="IBM Plex Mono, SFMono-Regular, Consolas, monospace" letter-spacing="0.06em" text-anchor="middle" fill="#0A2E16">
+<text x="71" y="124" font-size="10">QUESTION</text>
+<text x="71" y="140" font-size="9" fill-opacity="0.7">+ ROLE</text>
+<text x="215" y="124" font-size="10">MODEL</text>
+<text x="215" y="140" font-size="9" fill-opacity="0.7">WRITES SQL</text>
+<text x="354" y="124" font-size="10">SQLGLOT</text>
+<text x="354" y="140" font-size="9" fill-opacity="0.7">DUCKDB DIALECT</text>
+<text x="503" y="118" font-size="10">GUARD</text>
+<text x="503" y="133" font-size="9" fill-opacity="0.7">STMT · ALLOW-LISTS</text>
+<text x="503" y="147" font-size="9" fill-opacity="0.7">IDS · FAN/CHASM</text>
+<text x="71" y="244" font-size="10">GOLD</text>
+<text x="71" y="260" font-size="9" fill-opacity="0.7">QUERY</text>
+<text x="215" y="244" font-size="10">EVALUATOR</text>
+<text x="215" y="260" font-size="9" fill-opacity="0.7">RESULT MULTISET</text>
+<text x="354" y="238" font-size="10">READ-ONLY</text>
+<text x="354" y="252" font-size="10">DUCKDB</text>
+<text x="354" y="264" font-size="9" fill-opacity="0.7">10K ROW CAP</text>
+<text x="503" y="238" font-size="10">INJECT LIMIT</text>
+<text x="503" y="262" font-size="10" fill-opacity="0.7">1000</text>
+<text x="503" y="308" font-size="10">REFUSED</text>
+<text x="503" y="322" font-size="9" fill-opacity="0.7">VIOLATION CODES</text>
+</g>
+
+<g font-family="IBM Plex Mono, SFMono-Regular, Consolas, monospace" text-anchor="middle">
+<rect x="16" y="300" width="130" height="40" fill="#FFFFFF" fill-opacity="0.9" stroke="#16A34A" stroke-width="1"/>
+<text x="81" y="318" font-size="16" fill="#16A34A">32/35</text>
+<text x="81" y="332" font-size="9" letter-spacing="0.06em" fill="#0A2E16" fill-opacity="0.7">EX GUARDED</text>
+<rect x="160" y="300" width="130" height="40" fill="#FFFFFF" fill-opacity="0.9" stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1"/>
+<text x="225" y="318" font-size="16" fill="#0A2E16">22/35</text>
+<text x="225" y="332" font-size="9" letter-spacing="0.06em" fill="#0A2E16" fill-opacity="0.7">EX RAW</text>
+<rect x="304" y="300" width="120" height="40" fill="#FFFFFF" fill-opacity="0.9" stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1"/>
+<text x="364" y="318" font-size="16" fill="#0A2E16">2</text>
+<text x="364" y="332" font-size="9" letter-spacing="0.06em" fill="#0A2E16" fill-opacity="0.7">MAX REPAIRS</text>
+</g>
+</svg>

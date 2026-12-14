@@ -1,0 +1,55 @@
+{
+  "roles": [
+    {
+      "company": "DXC Technology",
+      "logo": "assets/images/logos/dxc-technology.svg",
+      "title": "IT Infrastructure Analyst",
+      "start": "June 2026",
+      "end": "Present",
+      "location": "Indianapolis, IN",
+      "highlights": [
+        "Managed enterprise network infrastructure and VMware vSphere environments, provisioning virtual servers and configuring network policies and routing to maintain 99.99% service availability.",
+        "Monitored the Linux application environment of a high-volume facial recognition platform, contributing to processing capacity of approximately 3,000 snapshots per second after three months.",
+        "Tested RESTful API integrations between GPS electronic tagging platforms and the ECU 911 national security system, validating interoperability across network, source code and system interfaces.",
+        "Administered Windows Server and Active Directory: user accounts, security groups, Group Policy, domain access and permissions."
+      ],
+      "technologies": [
+        "VMware vSphere",
+        "Ubuntu Linux",
+        "Apache Tomcat",
+        "MongoDB",
+        "OpenCV",
+        "JDK",
+        "RESTful APIs",
+        "Windows Server",
+        "Active Directory",
+        "Group Policy"
+      ]
+    },
+    {
+      "company": "Hexaware Technologies",
+      "logo": "assets/images/logos/hexaware-technologies.svg",
+      "title": "Systems Administrator / Infrastructure Support Engineer",
+      "start": "January 2021",
+      "end": "August 2024",
+      "location": "Hyderabad, India",
+      "highlights": [
+        "Supported enterprise IT infrastructure across Windows Server and Linux: system administration, server configuration, routine maintenance and troubleshooting.",
+        "Administered Active Directory and Group Policy, handling user provisioning, password management, security groups, domain support and access permissions.",
+        "Customized GLPI help desk software using PHP, CSS and MySQL on CentOS Linux to support internal IT service workflows and service-request management.",
+        "Supported a GLPI help desk handling approximately 1,350 tickets annually across 100 users, keeping ticket records organized."
+      ],
+      "technologies": [
+        "Windows Server",
+        "Linux",
+        "Active Directory",
+        "Group Policy",
+        "GLPI",
+        "PHP",
+        "CSS",
+        "MySQL",
+        "CentOS Linux"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "paragraphs": [
+    "I build Python tools that evaluate and harden LLM systems. They report attack success rates with confidence intervals, calibrate semantic-cache thresholds, validate citations and repair model output."
+  ],
+  "highlights": [
+    {
+      "label": "Focus",
+      "value": "Infrastructure reliability, AI/ML systems"
+    },
+    {
+      "label": "Degree",
+      "value": "M.S. Information Technology (AI), in progress"
+    },
+    {
+      "label": "Core stack",
+      "value": "VMware, Windows Server, Linux, Python"
+    }
+  ]
+}

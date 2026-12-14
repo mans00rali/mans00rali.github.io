@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-04 picklescope schematic</title>
+<desc>Blueprint of picklescope: a model file enters a format detector, routes to per-format static analysers, the pickle replay checks imports against an allow-list, and findings are reported as text, JSON or SARIF 2.1.0.</desc>
+<defs>
+<style>text{font-family:"IBM Plex Mono, SFMono-Regular, Consolas, monospace";font-size:10px;letter-spacing:.06em;fill:#0A2E16}.sm{font-size:9px}.dim{fill-opacity:.7}.acc{fill:#16A34A}</style>
+<pattern id="minor" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#0A2E16" stroke-opacity="0.05" stroke-width="1"/></pattern>
+<pattern id="major" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#0A2E16" stroke-opacity="0.09" stroke-width="1"/></pattern>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0A2E16" fill-opacity="0.7"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#16A34A"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="360" fill="#F6FBF5"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#minor)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#major)"/>
+
+<rect x="16" y="16" width="608" height="24" fill="#0A2E16" fill-opacity="0.04" stroke="#0A2E16" stroke-opacity="0.5" stroke-width="1"/>
+<text x="28" y="32">PN-04 · PICKLESCOPE · STATIC MODEL-FILE SCANNER, NEVER DESERIALIZES</text>
+
+<text class="dim sm" x="340" y="64">ANALYSERS</text>
+<text class="dim sm" x="512" y="64">POLICY &amp; REPORT</text>
+
+<rect x="32" y="160" width="96" height="56" fill="#FFFFFF" fill-opacity="0.6" stroke="#0A2E16" stroke-opacity="0.7" stroke-width="1"/>
+<text x="42" y="182">MODEL</text>
+<text x="42" y="196">FILE</text>
+<text class="dim sm" x="42" y="208">BINARY BLOB</text>
+
+<rect x="168" y="150" width="112" height="76" fill="#FFFFFF" fill-opacity="0.6" stroke="#0A2E16" stroke-opacity="0.7" stroke-width="1"/>
+<text x="178" y="180">FORMAT</text>
+<text x="178" y="194">DETECTOR</text>
+<text class="dim sm" x="178" y="212">MAGIC + SUFFIX</text>
+
+<rect x="340" y="72" width="132" height="28" fill="#16A34A" fill-opacity="0.08" stroke="#16A34A" stroke-width="1"/>
+<text class="acc" x="350" y="90">PICKLE REPLAY</text>
+<rect x="340" y="108" width="132" height="28" fill="#FFFFFF" fill-opacity="0.6" stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1"/>
+<text x="350" y="126">PYTORCH ZIP</text>
+<rect x="340" y="144" width="132" height="28" fill="#FFFFFF" fill-opacity="0.6" stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1"/>
+<text x="350" y="162">NUMPY</text>
+<rect x="340" y="180" width="132" height="28" fill="#FFFFFF" fill-opacity="0.6" stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1"/>
+<text x="350" y="198">KERAS</text>
+<rect x="340" y="216" width="132" height="28" fill="#FFFFFF" fill-opacity="0.6" stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1"/>
+<text x="350" y="234">SAFETENSORS</text>
+<rect x="340" y="252" width="132" height="28" fill="#FFFFFF" fill-opacity="0.6" stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1"/>
+<text x="350" y="270">GGUF / ONNX</text>
+
+<rect x="512" y="72" width="112" height="40" fill="#16A34A" fill-opacity="0.08" stroke="#16A34A" stroke-width="1"/>
+<text class="acc" x="522" y="88">ALLOW-LIST</text>
+<text class="dim sm" x="522" y="102">POLICY</text>
+<rect x="512" y="160" width="112" height="56" fill="#FFFFFF" fill-opacity="0.6" stroke="#0A2E16" stroke-opacity="0.7" stroke-width="1"/>
+<text x="522" y="182">FINDINGS</text>
+<text class="dim sm" x="522" y="202">SEVERITY RANKED</text>
+<rect x="512" y="236" width="112" height="44" fill="#FFFFFF" fill-opacity="0.6" stroke="#0A2E16" stroke-opacity="0.7" stroke-width="1"/>
+<text x="522" y="254">TEXT · JSON</text>
+<text x="522" y="268">SARIF 2.1.0</text>
+
+<path d="M128 188H168" fill="none" stroke="#16A34A" stroke-width="1" marker-end="url(#ag)"/>
+<path d="M280 188C310 188 310 86 340 86" fill="none" stroke="#16A34A" stroke-width="1" marker-end="url(#ag)"/>
+<path d="M280 188L340 122M280 188L340 158M280 188L340 194M280 188L340 230M280 188L340 266" fill="none" stroke="#0A2E16" stroke-opacity="0.5" stroke-width="1"/>
+<path d="M472 86L510 92" fill="none" stroke="#16A34A" stroke-width="1" marker-end="url(#ag)"/>
+<path d="M472 122H492M472 158H492M472 194H492M472 230H492M472 266H492M492 122V266" fill="none" stroke="#0A2E16" stroke-opacity="0.5" stroke-width="1"/>
+<path d="M492 188H510" fill="none" stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1" marker-end="url(#ah)"/>
+<path d="M568 112V158" fill="none" stroke="#16A34A" stroke-width="1" marker-end="url(#ag)"/>
+<path d="M568 216V234" fill="none" stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1" marker-end="url(#ah)"/>
+
+<rect x="32" y="300" width="124" height="36" fill="none" stroke="#16A34A" stroke-width="1"/>
+<text class="acc" x="44" y="322">6 FORMATS</text>
+<rect x="168" y="300" width="124" height="36" fill="none" stroke="#16A34A" stroke-width="1"/>
+<text class="acc" x="180" y="322">0 RUNTIME DEPS</text>
+<text class="dim sm" x="312" y="322">IMPORTS NO DESERIALIZER</text>
+</svg>

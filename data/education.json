@@ -1,0 +1,19 @@
+{
+  "entries": [
+    {
+      "institution": "Arizona State University",
+      "degree": "Master of Science",
+      "field": "Information Technology (AI Concentration), in progress",
+      "start": "August 2024",
+      "end": "May 2026"
+    },
+    {
+      "institution": "GITAM University",
+      "degree": "Bachelor of Technology",
+      "field": "Computer Science",
+      "start": "August 2020",
+      "end": "May 2024",
+      "location": "Hyderabad"
+    }
+  ]
+}

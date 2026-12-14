@@ -1,0 +1,46 @@
+{
+  "name": "Mansoor Syed",
+  "title": "IT Infrastructure Analyst building AI/ML systems",
+  "summary": "IT Infrastructure Analyst with 4+ years supporting enterprise infrastructure, Windows and Linux environments, virtualization and network operations. I am completing an M.S. in Information Technology with an AI concentration, and my Python projects focus on measuring LLM systems honestly: guardrails, caching, retrieval and routing.",
+  "location": "Lafayette, IN",
+  "readouts": [
+    {
+      "value": "99.99%",
+      "label": "service availability at DXC Technology"
+    },
+    {
+      "value": "~3,000",
+      "label": "snapshots per second, facial recognition pilot"
+    },
+    {
+      "value": "~1,350",
+      "label": "help desk tickets a year across 100 users"
+    },
+    {
+      "value": "4+ yrs",
+      "label": "of IT infrastructure experience"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "View projects",
+      "href": "#projects",
+      "kind": "primary"
+    },
+    {
+      "label": "Résumé",
+      "href": "assets/files/mansoor-syed-resume.pdf",
+      "kind": "resume"
+    },
+    {
+      "label": "Get in touch",
+      "href": "#contact",
+      "kind": "secondary"
+    }
+  ],
+  "social": {
+    "github": "https://github.com/mans00rali",
+    "email": "mansoorsyed.dev@gmail.com",
+    "phone": "623-302-2948"
+  }
+}

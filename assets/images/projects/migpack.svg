@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-09 migpack schematic</title>
+<desc>Pipeline from inference deployments through placement search, layout catalogue, MILP and churn-aware re-plan to mig-parted YAML, label plan and replica assignments.</desc>
+<defs>
+<style>text{font-family:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;font-size:10px;letter-spacing:.06em;fill:#0A2E16}.s{font-size:9px;fill-opacity:.7}.h{font-size:10px;font-weight:600}.g{fill:#16A34A}</style>
+<pattern id="gm" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#0A2E16" stroke-opacity=".05" stroke-width="1"/></pattern>
+<pattern id="gM" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#0A2E16" stroke-opacity=".09" stroke-width="1"/></pattern>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0A2E16"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#16A34A"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="360" fill="#F6FBF5"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#gm)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#gM)"/>
+
+<rect x="16" y="16" width="608" height="24" fill="#FFFFFF" fill-opacity=".6" stroke="#0A2E16" stroke-opacity=".6"/>
+<text x="28" y="32" class="h">PN-09 · MIGPACK · MIG LAYOUT PLANNER</text>
+
+<g stroke="#0A2E16" stroke-opacity=".6" fill="#FFFFFF" fill-opacity=".7">
+<rect x="16" y="64" width="100" height="46"/>
+<rect x="143" y="64" width="100" height="46"/>
+<rect x="270" y="64" width="100" height="46" stroke="#16A34A" stroke-opacity="1" stroke-width="1.5"/>
+<rect x="397" y="64" width="100" height="46"/>
+<rect x="524" y="64" width="100" height="46" stroke="#16A34A" stroke-opacity="1"/>
+<rect x="16" y="170" width="100" height="46"/>
+<rect x="143" y="170" width="100" height="46"/>
+<rect x="270" y="170" width="100" height="46"/>
+<rect x="397" y="170" width="100" height="46"/>
+<rect x="16" y="270" width="190" height="46"/>
+<rect x="225" y="270" width="190" height="46"/>
+<rect x="434" y="270" width="190" height="46"/>
+</g>
+
+<text x="24" y="83" class="h">DEPLOYMENTS</text><text x="24" y="98" class="s">mig-PROFILE</text>
+<text x="151" y="83" class="h">DEMAND</text><text x="151" y="98" class="s">devices/profile</text>
+<text x="278" y="83" class="h">MILP</text><text x="278" y="98" class="s">min GPUs</text>
+<text x="405" y="83" class="h">CHURN-AWARE</text><text x="405" y="98" class="s">max kept GPUs</text>
+<text x="532" y="83" class="h">PLAN</text><text x="532" y="98" class="s">layouts per GPU</text>
+
+<text x="24" y="189" class="h">SLOT TABLES</text><text x="24" y="204" class="s">A100-40GB, A30</text>
+<text x="151" y="189" class="h">PLACEMENT</text><text x="151" y="204" class="s">backtracking</text>
+<text x="278" y="189" class="h">CATALOGUE</text><text x="278" y="204" class="s">maximal layouts</text>
+<text x="405" y="189" class="h">CURRENT</text><text x="405" y="204" class="s">layouts per GPU</text>
+
+<text x="26" y="289" class="h">MIG-PARTED YAML</text><text x="26" y="304" class="s">per node, v1</text>
+<text x="235" y="289" class="h">LABEL PLAN</text><text x="235" y="304" class="s">nvidia.com/mig.config</text>
+<text x="444" y="289" class="h">REPLICA ASSIGNMENTS</text><text x="444" y="304" class="s">node, GPU, start slot</text>
+
+<g stroke="#0A2E16" stroke-opacity=".6" stroke-width="1" fill="none" marker-end="url(#a)">
+<line x1="116" y1="87" x2="142" y2="87" stroke="#16A34A" stroke-opacity="1" marker-end="url(#ag)"/>
+<line x1="243" y1="87" x2="269" y2="87" stroke="#16A34A" stroke-opacity="1" marker-end="url(#ag)"/>
+<line x1="370" y1="87" x2="396" y2="87" stroke="#16A34A" stroke-opacity="1" marker-end="url(#ag)"/>
+<line x1="497" y1="87" x2="523" y2="87" stroke="#16A34A" stroke-opacity="1" marker-end="url(#ag)"/>
+<line x1="116" y1="193" x2="142" y2="193"/>
+<line x1="243" y1="193" x2="269" y2="193"/>
+<line x1="320" y1="170" x2="320" y2="111"/>
+<line x1="447" y1="170" x2="447" y2="111"/>
+<line x1="574" y1="110" x2="574" y2="248" marker-end="none" stroke="#16A34A" stroke-opacity="1"/>
+<line x1="111" y1="248" x2="574" y2="248" marker-end="none"/>
+<line x1="111" y1="248" x2="111" y2="269"/>
+<line x1="320" y1="248" x2="320" y2="269"/>
+<line x1="529" y1="248" x2="529" y2="269"/>
+</g>
+
+<g stroke="#0A2E16" stroke-opacity=".6" fill="#FFFFFF" fill-opacity=".7">
+<rect x="16" y="326" width="190" height="18"/>
+<rect x="225" y="326" width="399" height="18"/>
+</g>
+<text x="24" y="339"><tspan class="g h">63</tspan> SLICES VS <tspan class="g h">9</tspan> GPUS (TRAP)</text>
+<text x="233" y="339">PLAN USES <tspan class="g h">21</tspan> MIG DEVICES</text>
+</svg>

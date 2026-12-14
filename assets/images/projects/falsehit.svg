@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-02 falsehit request flow</title>
+<desc>Request flow of the falsehit semantic cache gateway, with the key path in accent green.</desc>
+<defs>
+<style>.t{font-family:"IBM Plex Mono,SFMono-Regular,Consolas,monospace";letter-spacing:0.06em;fill:#0A2E16;text-transform:uppercase}.h{font-size:10px}.s{font-size:9px;fill-opacity:.7}.n{font-size:16px;fill:#16A34A}.b{fill:#FFFFFF;stroke:#0A2E16;stroke-opacity:.6;stroke-width:1}.k{stroke:#16A34A;stroke-width:1.2;fill:none}.w{stroke:#0A2E16;stroke-opacity:.6;stroke-width:1;fill:none}</style>
+<pattern id="m" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#0A2E16" stroke-opacity="0.05"/></pattern>
+<pattern id="M" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#0A2E16" stroke-opacity="0.09"/></pattern>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0A2E16" fill-opacity="0.6"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#16A34A"/></marker>
+</defs>
+<rect width="640" height="360" fill="#F6FBF5"/>
+<rect width="640" height="360" fill="url(#m)"/>
+<rect width="640" height="360" fill="url(#M)"/>
+<rect x="16" y="16" width="608" height="26" class="w"/>
+<text x="28" y="33" class="t h">PN-02 · FALSEHIT · SEMANTIC CACHE GATEWAY</text>
+
+<rect x="16" y="60" width="120" height="40" class="b"/>
+<text x="76" y="77" class="t h" text-anchor="middle">Bearer key</text>
+<text x="76" y="91" class="t s" text-anchor="middle">tenant</text>
+<rect x="168" y="60" width="120" height="40" class="b"/>
+<text x="228" y="77" class="t h" text-anchor="middle">Rate limit</text>
+<text x="228" y="91" class="t s" text-anchor="middle">token bucket</text>
+<rect x="320" y="60" width="120" height="40" class="b"/>
+<text x="380" y="77" class="t h" text-anchor="middle">Bypass?</text>
+<text x="380" y="91" class="t s" text-anchor="middle">temp&gt;0.3 · tools</text>
+<rect x="472" y="60" width="152" height="40" class="b"/>
+<text x="548" y="77" class="t h" text-anchor="middle">Exact key lookup</text>
+<text x="548" y="91" class="t s" text-anchor="middle">partition + message</text>
+
+<rect x="472" y="140" width="152" height="44" class="b"/>
+<text x="548" y="158" class="t h" text-anchor="middle">Cosine + guards</text>
+<text x="548" y="173" class="t s" text-anchor="middle">tau · num · neg · object</text>
+<rect x="320" y="140" width="120" height="44" class="b"/>
+<text x="380" y="158" class="t h" text-anchor="middle">Cache hit</text>
+<text x="380" y="173" class="t s" text-anchor="middle">serve, x-cache:hit</text>
+
+<rect x="472" y="230" width="152" height="44" class="b"/>
+<text x="548" y="248" class="t h" text-anchor="middle">Spend cap</text>
+<text x="548" y="263" class="t s" text-anchor="middle">monthly, 429 if reached</text>
+<rect x="320" y="230" width="120" height="44" class="b"/>
+<text x="380" y="248" class="t h" text-anchor="middle">Primary</text>
+<text x="380" y="263" class="t s" text-anchor="middle">upstream + breaker</text>
+<rect x="168" y="230" width="120" height="44" class="b"/>
+<text x="228" y="248" class="t h" text-anchor="middle">Secondary</text>
+<text x="228" y="263" class="t s" text-anchor="middle">failover upstream</text>
+
+<rect x="168" y="290" width="272" height="38" class="b"/>
+<text x="304" y="306" class="t h" text-anchor="middle">Store + TTL + tag</text>
+<text x="304" y="320" class="t s" text-anchor="middle">cost recorded per answer</text>
+<rect x="16" y="290" width="120" height="38" class="b"/>
+<text x="76" y="306" class="t h" text-anchor="middle">Cost ledger</text>
+<text x="76" y="320" class="t s" text-anchor="middle">Decimal, per tenant</text>
+
+<rect x="16" y="140" width="120" height="44" class="b"/>
+<text x="76" y="160" class="n" text-anchor="middle">95%</text>
+<text x="76" y="176" class="t s" text-anchor="middle">CP upper bound</text>
+<rect x="16" y="230" width="120" height="44" class="b"/>
+<text x="76" y="250" class="n" text-anchor="middle">5,000</text>
+<text x="76" y="266" class="t s" text-anchor="middle">replayed requests</text>
+
+<line x1="136" y1="80" x2="168" y2="80" class="k" marker-end="url(#k)"/>
+<line x1="288" y1="80" x2="320" y2="80" class="k" marker-end="url(#k)"/>
+<line x1="440" y1="80" x2="472" y2="80" class="k" marker-end="url(#k)"/>
+<line x1="548" y1="100" x2="548" y2="140" class="k" marker-end="url(#k)"/>
+<text x="556" y="124" class="t s">miss</text>
+<line x1="472" y1="162" x2="440" y2="162" class="k" marker-end="url(#k)"/>
+<line x1="548" y1="184" x2="548" y2="230" class="w" marker-end="url(#a)"/>
+<text x="556" y="210" class="t s">veto</text>
+<line x1="472" y1="252" x2="440" y2="252" class="w" marker-end="url(#a)"/>
+<line x1="320" y1="252" x2="288" y2="252" class="w" marker-end="url(#a)"/>
+<line x1="380" y1="274" x2="380" y2="290" class="w" marker-end="url(#a)"/>
+<line x1="228" y1="274" x2="228" y2="290" class="w" marker-end="url(#a)"/>
+<line x1="168" y1="309" x2="136" y2="309" class="w" marker-end="url(#a)"/>
+</svg>

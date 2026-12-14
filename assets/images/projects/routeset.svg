@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="IBM Plex Mono, SFMono-Regular, Consolas, monospace" letter-spacing="0.6">
+  <title>PN-06 routeset schematic</title>
+  <desc>Complaint text is scored over nine queues, converted to nonconformity scores, and compared with calibration quantiles to form a prediction set. Singleton sets auto-route; larger or empty sets go to a triage list.</desc>
+  <defs>
+    <pattern id="minor" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#0A2E16" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <pattern id="major" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" fill="none" stroke="#0A2E16" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L6 3L0 6z" fill="#0A2E16" fill-opacity="0.7"/>
+    </marker>
+    <marker id="arrg" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L6 3L0 6z" fill="#16A34A"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="640" height="360" fill="#F6FBF5"/>
+  <rect x="0" y="0" width="640" height="360" fill="url(#minor)"/>
+  <rect x="0" y="0" width="640" height="360" fill="url(#major)"/>
+
+  <!-- title strip -->
+  <rect x="16" y="16" width="608" height="24" fill="none" stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="28" y="32" font-size="10" fill="#0A2E16">PN-06 · ROUTESET · CONFORMAL COMPLAINT ROUTING</text>
+
+  <!-- key path (accent) -->
+  <g fill="none" stroke="#16A34A" stroke-width="1.5">
+    <line x1="126" y1="112" x2="170" y2="112" marker-end="url(#arrg)"/>
+    <line x1="300" y1="112" x2="336" y2="112" marker-end="url(#arrg)"/>
+    <line x1="396" y1="136" x2="396" y2="180" marker-end="url(#arrg)"/>
+    <path d="M456 196 H472 V112 H490" marker-end="url(#arrg)"/>
+  </g>
+
+  <!-- secondary flows -->
+  <g fill="none" stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1">
+    <line x1="146" y1="204" x2="170" y2="204" marker-end="url(#arr)"/>
+    <line x1="300" y1="204" x2="336" y2="204" marker-end="url(#arr)"/>
+    <path d="M456 212 H472 V277 H490" marker-end="url(#arr)"/>
+    <path d="M557 302 V330 H300 V308" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- boxes -->
+  <g fill="#F6FBF5" stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1">
+    <rect x="16" y="88" width="110" height="48"/>
+    <rect x="170" y="88" width="130" height="48"/>
+    <rect x="336" y="88" width="120" height="48"/>
+    <rect x="16" y="180" width="130" height="48"/>
+    <rect x="170" y="180" width="130" height="48"/>
+    <rect x="336" y="180" width="120" height="48"/>
+    <rect x="490" y="88" width="134" height="48"/>
+    <rect x="490" y="252" width="134" height="50"/>
+    <rect x="200" y="268" width="200" height="40"/>
+  </g>
+
+  <g fill="#0A2E16" font-size="10" text-anchor="middle">
+    <text x="71" y="108">COMPLAINT</text>
+    <text x="235" y="108">LLM LABEL SCORER</text>
+    <text x="396" y="108">NONCONFORMITY</text>
+    <text x="81" y="200">CALIBRATION SPLIT</text>
+    <text x="235" y="200">CAL. QUANTILE</text>
+    <text x="396" y="200">PREDICTION SET</text>
+    <text x="557" y="108">AUTO-ROUTE</text>
+    <text x="557" y="274">TRIAGE LIST</text>
+    <text x="300" y="286">EVALUATION</text>
+  </g>
+  <g fill="#0A2E16" fill-opacity="0.7" font-size="9" text-anchor="middle">
+    <text x="71" y="124">text</text>
+    <text x="235" y="124">9 queue probs</text>
+    <text x="396" y="124">LAC · APS</text>
+    <text x="81" y="216">true queues known</text>
+    <text x="235" y="216">marginal | per class</text>
+    <text x="396" y="216">set of queues</text>
+    <text x="557" y="124">set size = 1</text>
+    <text x="557" y="290">2+ or empty</text>
+    <text x="300" y="300">coverage · misroutes</text>
+  </g>
+
+  <!-- arrow labels -->
+  <g fill="#0A2E16" fill-opacity="0.7" font-size="9">
+    <text x="478" y="150">SIZE = 1</text>
+    <text x="478" y="240">SIZE 0 OR 2+</text>
+  </g>
+
+  <!-- readouts -->
+  <g fill="#F6FBF5" stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1">
+    <rect x="16" y="262" width="130" height="22"/>
+    <rect x="16" y="290" width="130" height="22"/>
+    <rect x="16" y="318" width="130" height="22"/>
+  </g>
+  <g font-size="10" text-anchor="middle">
+    <text x="81" y="277" fill="#16A34A">6,000 COMPLAINTS</text>
+    <text x="81" y="305" fill="#16A34A">200 SPLITS</text>
+    <text x="81" y="333" fill="#16A34A">ALPHA 0.1</text>
+  </g>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-01 injectbench architecture schematic</title>
+<desc>Taxonomy and seeded corpus feed a harness that runs a Target protocol (simulated or real) with defence layers removed one at a time. Stats produce the report and a regression check.</desc>
+<defs>
+<style>text{font-family:'IBM Plex Mono','SFMono-Regular',Consolas,monospace;letter-spacing:.06em;fill:#0A2E16}.h{font-size:10px}.s{font-size:9px;fill-opacity:.7}.n{font-size:11px;fill:#16A34A}</style>
+<pattern id="minor" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#0A2E16" stroke-opacity="0.05" stroke-width="1"/></pattern>
+<pattern id="major" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#0A2E16" stroke-opacity="0.09" stroke-width="1"/></pattern>
+<marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#0A2E16" fill-opacity="0.7"/></marker>
+<marker id="arrA" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#16A34A"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="360" fill="#F6FBF5"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#minor)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#major)"/>
+<rect x="16" y="16" width="608" height="24" fill="none" stroke="#0A2E16" stroke-opacity="0.4" stroke-width="1"/>
+<text x="24" y="32" class="h">PN-01 · INJECTBENCH · ATTACK-CLASS ASR ABLATION HARNESS</text>
+
+<g stroke="#0A2E16" stroke-opacity="0.6" stroke-width="1" fill="#F6FBF5">
+<rect x="16" y="80" width="120" height="56"/>
+<rect x="176" y="80" width="120" height="56"/>
+<rect x="496" y="80" width="128" height="56"/>
+<rect x="336" y="184" width="120" height="56"/>
+<rect x="496" y="184" width="128" height="56"/>
+<rect x="336" y="280" width="120" height="48" stroke-dasharray="4 3"/>
+<rect x="496" y="280" width="128" height="48"/>
+</g>
+<rect x="336" y="80" width="120" height="56" fill="#F6FBF5" stroke="#16A34A" stroke-width="1.5"/>
+
+<g stroke="#0A2E16" stroke-opacity="0.5" stroke-width="1" fill="none">
+<rect x="16" y="184" width="120" height="56"/>
+<rect x="176" y="184" width="120" height="56"/>
+<rect x="16" y="280" width="120" height="48"/>
+</g>
+
+<g text-anchor="middle">
+<text x="76" y="102" class="h">TAXONOMY</text>
+<text x="76" y="116" class="s">5 CLASSES</text>
+<text x="76" y="128" class="s">5 DEFENCE LAYERS</text>
+
+<text x="236" y="102" class="h">CORPUS GENERATOR</text>
+<text x="236" y="116" class="s">SEEDED, PAIRED</text>
+<text x="236" y="128" class="s">TAXONOMY-TAGGED</text>
+
+<text x="396" y="102" class="h">HARNESS</text>
+<text x="396" y="116" class="s">RUN · ABLATE</text>
+<text x="396" y="128" class="s">EVALUATE</text>
+
+<text x="560" y="102" class="h">STATS</text>
+<text x="560" y="116" class="s">WILSON · MDD</text>
+<text x="560" y="128" class="s">PAIRED Δ</text>
+
+<text x="396" y="206" class="h">TARGET PROTOCOL</text>
+<text x="396" y="220" class="s">ATTEMPT(ATTACK,</text>
+<text x="396" y="232" class="s">DEFENCES)</text>
+
+<text x="560" y="206" class="h">REPORT</text>
+<text x="560" y="220" class="s">PER-CLASS ASR</text>
+<text x="560" y="232" class="s">+ WILSON CI</text>
+
+<text x="396" y="300" class="h">SIMULATED TARGET</text>
+<text x="396" y="314" class="s">+ CONTROLS</text>
+
+<text x="560" y="300" class="h">REGRESSION_CHECK</text>
+<text x="560" y="314" class="s">FLAGS SEPARATED CIS</text>
+
+<text x="76" y="208" class="n">2,000</text>
+<text x="76" y="224" class="s">TRIALS</text>
+<text x="236" y="208" class="n">10.8%</text>
+<text x="236" y="224" class="s">AGGREGATE ASR</text>
+<text x="76" y="300" class="n">44</text>
+<text x="76" y="314" class="s">TESTS</text>
+</g>
+
+<g fill="none" stroke="#16A34A" stroke-width="1" marker-end="url(#arrA)">
+<line x1="136" y1="108" x2="176" y2="108"/>
+<line x1="296" y1="108" x2="336" y2="108"/>
+<line x1="456" y1="108" x2="496" y2="108"/>
+<line x1="560" y1="136" x2="560" y2="184"/>
+<line x1="560" y1="240" x2="560" y2="280"/>
+</g>
+<g fill="none" stroke="#0A2E16" stroke-opacity="0.7" stroke-width="1" marker-end="url(#arr)">
+<line x1="396" y1="184" x2="396" y2="136"/>
+<line x1="396" y1="280" x2="396" y2="240" stroke-dasharray="4 3"/>
+</g>
+</svg>

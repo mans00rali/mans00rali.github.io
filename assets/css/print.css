@@ -1,0 +1,174 @@
+/* Mint Minimal, printed: everything on white in dark ink, nothing hidden by a reveal, no
+ * chrome (the bar, the palette, the mesh), and cards kept whole across pages. */
+
+@page {
+  margin: 14mm 12mm;
+}
+
+html,
+body {
+  background: #fff !important;
+  color: #0a2e16 !important;
+}
+
+.bar,
+.progress,
+.palette,
+.skip,
+.mesh,
+.portrait-glow,
+.cmdk,
+.menu-btn,
+.foot-hint,
+.foot-top,
+.copy,
+.toast,
+.caret {
+  display: none !important;
+}
+
+.motion-ok .reveal,
+.reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+*,
+*::before,
+*::after {
+  animation: none !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+/* the gradient words print as solid dark green */
+.grad,
+.name-last,
+.stop,
+.kit-readout__value,
+.num {
+  background: none !important;
+  color: #166534 !important;
+  -webkit-text-fill-color: #166534 !important;
+}
+
+.hero {
+  padding: 0 0 8mm;
+}
+
+.hero-grid {
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) !important;
+  gap: 8mm !important;
+}
+
+.hero--solo .hero-grid {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
+.hero-side {
+  order: 0 !important;
+}
+
+.name {
+  font-size: 30pt !important;
+}
+
+.portrait {
+  max-width: 48mm;
+}
+
+.sec,
+.creds {
+  padding-block: 6mm !important;
+}
+
+.toolbelt {
+  border: 0;
+  background: #fff !important;
+}
+
+.tile,
+.role,
+.show,
+.repo,
+.edu,
+.certs,
+.belt,
+.readouts .kit-readout,
+.finale-card,
+.stage,
+.repo-cover,
+.show-media,
+.media-drawing,
+.status,
+.mailrow,
+.channels .kit-contact,
+.chips > li {
+  border-color: #c9d6cc !important;
+  background: #fff !important;
+}
+
+.role,
+.show,
+.repo,
+.edu,
+.cert,
+.tile,
+.belt-row,
+.kit-readout {
+  break-inside: avoid;
+}
+
+.head {
+  break-inside: avoid;
+  break-after: avoid;
+}
+
+.bento > .readouts,
+.hero-side {
+  break-inside: avoid;
+}
+
+.repos {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+.repos > .repo {
+  grid-column: span 1 !important;
+}
+
+.show-body {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+}
+
+.show-media img {
+  max-height: 70mm;
+}
+
+.stage > li::before,
+.checks > li::before {
+  background: #e3efe5 !important;
+}
+
+.stage > li::after {
+  border-color: #166534 !important;
+}
+
+.timeline::before {
+  background: #c9d6cc !important;
+}
+
+.finale-card {
+  padding: 6mm !important;
+}
+
+.channels .kit-contact,
+.mailrow .kit-contact {
+  color: #0a2e16 !important;
+}
+
+a {
+  color: inherit !important;
+  text-decoration: none !important;
+}

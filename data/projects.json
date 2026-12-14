@@ -1,0 +1,245 @@
+{
+  "projects": [
+    {
+      "name": "injectbench",
+      "category": "LLM security evaluation",
+      "description": "A prompt-injection harness that reports attack success rate per attack class with confidence intervals and ablates which guardrail layers earn their latency cost.",
+      "highlights": [
+        "Full-stack aggregate ASR of 10.8% [9.5%, 12.2%] over 2,000 trials, hiding a worst class (roleplay_framing) at 46.5%.",
+        "Flags a redundant layer: provenance_tagger flipped 0 of 2,000 trials and costs 11 ms.",
+        "Five-class attack taxonomy, Wilson 95% intervals and 44 tests; standard library only."
+      ],
+      "technologies": [
+        "Python",
+        "Wilson intervals",
+        "Ablation testing",
+        "GitHub Actions",
+        "GitHub Pages"
+      ],
+      "links": {
+        "source": "https://github.com/mans00rali/injectbench"
+      },
+      "image": "assets/images/projects/injectbench.svg",
+      "hero": {
+        "src": "assets/images/projects/injectbench-hero.jpg",
+        "alt": "injectbench — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "falsehit",
+      "category": "LLM gateway",
+      "description": "A FastAPI gateway that caches OpenAI-compatible chat calls behind a semantic cache. Its similarity threshold is calibrated from a statistical bound on false hits.",
+      "highlights": [
+        "Threshold is the smallest value whose one-sided 95% Clopper-Pearson upper bound on false-hit rate meets a target.",
+        "Rule-based guards veto matches that differ in a number, a negation or an object.",
+        "Replays 5,000 labelled requests through the app with no network."
+      ],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Clopper-Pearson bound",
+        "Decimal ledger",
+        "OpenAI-compatible API",
+        "GitHub Actions"
+      ],
+      "links": {
+        "source": "https://github.com/mans00rali/falsehit"
+      },
+      "image": "assets/images/projects/falsehit.svg",
+      "hero": {
+        "src": "assets/images/projects/falsehit-hero.jpg",
+        "alt": "falsehit — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "asofrag",
+      "category": "Retrieval-augmented generation",
+      "description": "A RAG tool that answers HR handbook questions using only the clause versions in force on a given date, then validates every citation.",
+      "highlights": [
+        "Scores a citation to a superseded clause version as wrong even when the quote matches verbatim.",
+        "Compares against a naive recency-boosted retriever over 60 questions on a five-edition handbook.",
+        "Re-asks once with error codes, then abstains with a reason."
+      ],
+      "technologies": [
+        "Python",
+        "BM25",
+        "Reciprocal rank fusion",
+        "NumPy",
+        "pydantic",
+        "GitHub Actions"
+      ],
+      "links": {
+        "source": "https://github.com/mans00rali/asofrag"
+      },
+      "image": "assets/images/projects/asofrag.svg",
+      "hero": {
+        "src": "assets/images/projects/asofrag-hero.jpg",
+        "alt": "asofrag — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "picklescope",
+      "category": "ML supply-chain security",
+      "description": "A static scanner for ML model files (pickle, PyTorch, Keras, safetensors, GGUF, ONNX) that never deserializes them. It checks every import against an allow-list policy.",
+      "highlights": [
+        "Covers six model formats with rule families such as PKL100-PKL116 and GG400-GG415.",
+        "Reports as text, JSON or SARIF 2.1.0.",
+        "Zero runtime dependencies; an AST test enforces that no deserializer is imported."
+      ],
+      "technologies": [
+        "Python",
+        "SARIF",
+        "PyTorch",
+        "safetensors",
+        "GGUF",
+        "ONNX"
+      ],
+      "links": {
+        "source": "https://github.com/mans00rali/picklescope"
+      },
+      "image": "assets/images/projects/picklescope.svg",
+      "hero": {
+        "src": "assets/images/projects/picklescope-hero.jpg",
+        "alt": "picklescope — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "fantrap",
+      "category": "Text-to-SQL safety",
+      "description": "A guarded text-to-SQL pipeline over a DuckDB accounts-receivable warehouse. A sqlglot guard rejects fan-trap and chasm-trap joins, writes and invented identifiers before execution.",
+      "highlights": [
+        "Execution accuracy on answerable questions of 32/35 guarded versus 22/35 raw.",
+        "Data leaks of 0 guarded versus 3 raw; wrong answers returned without error of 2 versus 8.",
+        "No write attempts reached DuckDB when guarded (2 sent when raw)."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "sqlglot",
+        "Text-to-SQL",
+        "pytest",
+        "GitHub Actions"
+      ],
+      "links": {
+        "source": "https://github.com/mans00rali/fantrap"
+      },
+      "image": "assets/images/projects/fantrap.svg",
+      "hero": {
+        "src": "assets/images/projects/fantrap-hero.jpg",
+        "alt": "fantrap — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "routeset",
+      "category": "Conformal prediction",
+      "description": "A complaint-routing tool that uses an LLM's label scores and split conformal prediction to return a set of plausible queues. It auto-routes only unambiguous cases.",
+      "highlights": [
+        "Per-class (Mondrian) calibration protects the rare fraud queue, which is 4% of volume.",
+        "Coverage checked empirically over 200 random splits at alpha = 0.1.",
+        "Nine queues, 2,000 calibration and 4,000 test complaints."
+      ],
+      "technologies": [
+        "Python",
+        "Conformal prediction",
+        "LLM scoring",
+        "OpenAI-compatible API",
+        "pytest",
+        "GitHub Actions"
+      ],
+      "links": {
+        "source": "https://github.com/mans00rali/routeset"
+      },
+      "image": "assets/images/projects/routeset.svg",
+      "hero": {
+        "src": "assets/images/projects/routeset-hero.jpg",
+        "alt": "routeset — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "manifestfix",
+      "category": "LLM output validation",
+      "description": "Validates and repairs LLM extraction of freight manifests. It re-asks the model only about the violated rule and sends unresolved documents to a review queue.",
+      "highlights": [
+        "Nine cross-field rules, including ISO 6346 container check digits and a bundled list of 146 ports.",
+        "Frozen-field merge: edits outside the failed paths are discarded.",
+        "Offline evaluation of three configurations on 300 documents, counting silent errors."
+      ],
+      "technologies": [
+        "Python",
+        "pydantic",
+        "ISO 6346",
+        "OpenAI-compatible API",
+        "pytest",
+        "GitHub Actions"
+      ],
+      "links": {
+        "source": "https://github.com/mans00rali/manifestfix"
+      },
+      "image": "assets/images/projects/manifestfix.svg",
+      "hero": {
+        "src": "assets/images/projects/manifestfix-hero.jpg",
+        "alt": "manifestfix — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "quantfrontier",
+      "category": "Model quantisation",
+      "description": "A quantisation quality/latency frontier measured on downstream tasks and output divergence instead of perplexity, using real integer quantisation on a small MLP.",
+      "highlights": [
+        "Shows a config picked by aggregate quality (perplexity 9.51) that breaks json_schema_valid (0.023).",
+        "Harness check: 8-field record score 0.660 against the planted expectation of 0.663.",
+        "Per-task Pareto frontiers and cliff detection; 29 tests."
+      ],
+      "technologies": [
+        "Python",
+        "Integer quantisation",
+        "Pareto frontier",
+        "KL divergence",
+        "unittest"
+      ],
+      "links": {
+        "source": "https://github.com/mans00rali/quantfrontier"
+      },
+      "image": "assets/images/projects/quantfrontier.svg",
+      "hero": {
+        "src": "assets/images/projects/quantfrontier-hero.jpg",
+        "alt": "quantfrontier — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "migpack",
+      "category": "GPU inference planning",
+      "description": "A Python CLI that plans NVIDIA MIG layouts and replica assignments for Kubernetes inference fleets. It uses a mixed-integer program to minimise GPUs.",
+      "highlights": [
+        "Catches mixes that sum to 7 of 7 compute slices but need 9 of 8 memory slots.",
+        "Planted trap: 63 compute slices suggest 9 GPUs by slice arithmetic.",
+        "Writes mig-parted configs, a label plan and replica-to-device assignments."
+      ],
+      "technologies": [
+        "Python",
+        "SciPy HiGHS MILP",
+        "Kubernetes",
+        "NVIDIA MIG",
+        "mig-parted",
+        "pytest"
+      ],
+      "links": {
+        "source": "https://github.com/mans00rali/migpack"
+      },
+      "image": "assets/images/projects/migpack.svg",
+      "hero": {
+        "src": "assets/images/projects/migpack-hero.jpg",
+        "alt": "migpack — Concept render",
+        "caption": "Concept render"
+      }
+    }
+  ]
+}
